@@ -1,6 +1,7 @@
 /* Header border on scroll + active nav link */
 const header = document.getElementById('header')
-const navLinks = [...document.querySelectorAll('.nav__links a')]
+// only in-page links (talk pages link back to the home page instead)
+const navLinks = [...document.querySelectorAll('.nav__links a[href^="#"]')]
 const sections = navLinks.map(a => document.querySelector(a.getAttribute('href')))
 
 function onScroll() {
@@ -67,9 +68,41 @@ function closeViewer() {
     if (lastFocus) lastFocus.focus()
 }
 
-document.querySelectorAll('[data-view-src]').forEach(b => b.addEventListener('click', openViewer))
-viewerClose.addEventListener('click', closeViewer)
-viewer.addEventListener('click', e => { if (e.target === viewer) closeViewer() })
-document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && viewer.classList.contains('is-open')) closeViewer()
-})
+if (viewer) {
+    document.querySelectorAll('[data-view-src]').forEach(b => b.addEventListener('click', openViewer))
+    viewerClose.addEventListener('click', closeViewer)
+    viewer.addEventListener('click', e => { if (e.target === viewer) closeViewer() })
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && viewer.classList.contains('is-open')) closeViewer()
+    })
+}
+
+/* Share links: copy a talk's URL (native share sheet on phones) */
+const toast = document.createElement('div')
+toast.className = 'toast'
+toast.setAttribute('role', 'status')
+document.body.appendChild(toast)
+let toastTimer = null
+
+function showToast(msg) {
+    toast.textContent = msg
+    toast.classList.add('is-visible')
+    clearTimeout(toastTimer)
+    toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2200)
+}
+
+async function shareLink(e) {
+    const { share: url, shareTitle: title } = e.currentTarget.dataset
+    const touch = window.matchMedia('(pointer: coarse)').matches
+    if (touch && navigator.share) {
+        try { await navigator.share({ title, url }); return } catch (err) { if (err.name === 'AbortError') return }
+    }
+    try {
+        await navigator.clipboard.writeText(url)
+        showToast('Link copied')
+    } catch (err) {
+        window.prompt('Copy this link:', url)
+    }
+}
+
+document.querySelectorAll('[data-share]').forEach(b => b.addEventListener('click', shareLink))
