@@ -1,0 +1,47 @@
+# Pawan Kumar Adda
+
+> Pawan Kumar Adda is a Senior Director of Product Management at Salesforce, leading Partner Cloud and Sales Cloud and building agentic AI experiences for direct and partner (indirect) sales. 15+ years in B2B SaaS; guest faculty for product management at HSB, Jaipur.
+
+Pawan Kumar Adda (also listed as Pawan Kumar) is a product leader based in India. He is an engineer turned product manager with an MBA from the University of British Columbia, and he co-founded a startup, Mentrio. He writes about partner ecosystems, agentic AI and product management on LinkedIn, speaks at product meetups, and teaches Product Management - I in the MBA in Product Management at HSB, Jaipur.
+
+## Profile
+
+- [Portfolio home page](https://pawankumaradda.github.io/): role, focus areas, selected products, writing, talks, teaching and experience
+- [LinkedIn](https://www.linkedin.com/in/pawankumaradda/): full work history and articles
+- [GitHub](https://github.com/pawankumaradda?tab=repositories): code and side projects
+
+## Current role
+
+- Senior Director, Product Management at Salesforce, leading Partner Cloud (partner relationship management) and Sales Cloud (CRM for sales teams)
+- Focus: agentic AI experiences for direct and partner (indirect) sales, partner and channel ecosystems, seller productivity
+- Previously at Salesforce: Revenue Cloud (quote-to-cash) and Customer Availability & Trust
+
+## Experience
+
+- Salesforce: Senior Director, Product Management (current)
+- HSB, Jaipur: Guest Faculty, MBA in Product Management (2026-27)
+- Gainsight: Product Management
+- Mentrio: Co-founder
+- Clio (Canada): Product Management
+- Mybazinga (Canada): Product
+- Mastek: Software Engineer
+
+## Education
+
+- MBA, University of British Columbia
+- PG Diploma in AI & Machine Learning, Great Lakes Institute of Management and UT Austin McCombs
+- B.E. in Information Technology, University of Mumbai
+
+## Talks
+
+- [AI in the Product Manager's Toolkit: Beyond the Hype](https://pawankumaradda.github.io/talks/ai-in-the-pm-toolkit/): Where AI genuinely changes a PM's week, and how to adopt it surgically instead of as a tourist or a maximalist. 2026-04.
+- [Effective Instrumentation Strategies for Data-driven Product Management](https://pawankumaradda.github.io/talks/instrumentation-for-data-driven-pm/): What to track, how to instrument it, and how to turn product analytics into decisions. ProductCamp Hyderabad webinar, 2020-06.
+- [Product Management in Startups vs Enterprises, and Surviving Your First 90 Days as a PM](https://pawankumaradda.github.io/talks/pm-startups-vs-enterprises/): How the PM job differs by company stage, and a 30-60-90 day plan for a new PM role. The Product Folks Hyderabad meetup #8, 2020-02.
+
+## Teaching
+
+- Product Management - I (course code ED2110), core Term I course of the MBA in Product Management at HSB, Jaipur, 2026-27: 15 sessions, 22.5 contact hours. Covers the PM role, product sense, strategy, discovery, PRDs, prioritization, roadmapping and stakeholder management.
+
+## Contact
+
+- Best reached by message on [LinkedIn](https://www.linkedin.com/in/pawankumaradda/).

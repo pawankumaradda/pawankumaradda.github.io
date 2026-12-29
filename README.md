@@ -27,3 +27,13 @@ A minimal one-page portfolio in plain HTML, CSS and JavaScript with no build ste
 To update the live site, edit the file on GitHub (pencil icon, or **Add file → Upload files** to replace an image) and commit. GitHub Pages redeploys within a minute or two.
 
 After changing `styles.css` or `main.js`, bump the `?v=` number on their links in `index.html` so visitors' browsers fetch the new file instead of a cached copy.
+
+## Search and AI agents
+
+The site is set up to be easy for search engines and AI agents to read:
+
+- `index.html` and each talk page carry schema.org structured data (JSON-LD) describing the person, the talks and the course.
+- `robots.txt` allows all crawlers, including AI crawlers, and points to `sitemap.xml`.
+- `llms.txt` is a plain-text summary of the profile with links, for AI agents.
+
+When you add a page, a talk or a new role, update `sitemap.xml`, `llms.txt` and the JSON-LD block in `index.html` to match.

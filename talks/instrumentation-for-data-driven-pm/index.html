@@ -7,7 +7,9 @@
     <meta name="description" content="What to track, how to instrument it, and how to turn product analytics into decisions.">
     <link rel="canonical" href="https://pawankumaradda.github.io/talks/instrumentation-for-data-driven-pm/">
 
+    <meta name="author" content="Pawan Kumar Adda">
     <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Pawan Kumar Adda">
     <meta property="og:url" content="https://pawankumaradda.github.io/talks/instrumentation-for-data-driven-pm/">
     <meta property="og:title" content="Effective Instrumentation Strategies for Data-driven Product Management">
     <meta property="og:description" content="Talk by Pawan Kumar Adda · ProductCamp Hyderabad · Jun 2020. What to track, how to instrument it, and how to turn product analytics into decisions.">
@@ -15,8 +17,89 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../../assets/css/unicons.css?v=202612181133">
-    <link rel="stylesheet" href="../../assets/css/styles.css?v=202612181133">
+    <link rel="stylesheet" href="../../assets/css/unicons.css?v=202612290318">
+    <link rel="stylesheet" href="../../assets/css/styles.css?v=202612290318">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://pawankumaradda.github.io/talks/instrumentation-for-data-driven-pm/#talk",
+      "name": "Effective Instrumentation Strategies for Data-driven Product Management",
+      "description": "What to track, how to instrument it, and how to turn product analytics into decisions.",
+      "url": "https://pawankumaradda.github.io/talks/instrumentation-for-data-driven-pm/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://pawankumaradda.github.io/#person",
+        "name": "Pawan Kumar Adda",
+        "url": "https://pawankumaradda.github.io/"
+      },
+      "dateCreated": "2020-06-20",
+      "inLanguage": "en",
+      "genre": "Talk",
+      "abstract": "Product instrumentation means mapping your product to find the data points that matter: user actions, intents and whether users reach their goals. Usage signals feed product analytics, engagement, churn prediction and prioritisation. Teams usually move through four phases: asking an engineer friend, hacking an existing tool, dumping raw data, and finally building a shared data fabric with one taxonomy. A four-step framework: Define the business outcomes (ROI, churn, LTV, conversion); Align on project structure, naming, properties and privacy; Instrument critical journeys end to end; Refine by clearing event debt and keeping the taxonomy current. Best practices: track only properties you will use, name things consistently, put key properties on every event in a critical path, and check privacy before tracking sensitive data.",
+      "isPartOf": {
+        "@id": "https://pawankumaradda.github.io/#website"
+      },
+      "associatedMedia": {
+        "@type": "PresentationDigitalDocument",
+        "name": "Effective Instrumentation Strategies for Data-driven Product Management (slides)",
+        "encodingFormat": "application/pdf",
+        "url": "https://drive.google.com/file/d/1BCSNJDWQZjqvq67oyK_USKlT2pX4eWK-/view"
+      },
+      "video": {
+        "@type": "VideoObject",
+        "name": "Effective Instrumentation Strategies for Data-driven Product Management",
+        "description": "What to track, how to instrument it, and how to turn product analytics into decisions.",
+        "thumbnailUrl": "https://i.ytimg.com/vi/6spkR2c9NLI/hqdefault.jpg",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/6spkR2c9NLI",
+        "contentUrl": "https://www.youtube.com/watch?v=202612290318spkR2c9NLI"
+      }
+    },
+    {
+      "@type": "Event",
+      "name": "ProductCamp Hyderabad webinar",
+      "startDate": "2020-06-20",
+      "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": {
+        "@type": "VirtualLocation",
+        "url": "https://www.youtube.com/watch?v=202612290318spkR2c9NLI"
+      },
+      "performer": {
+        "@id": "https://pawankumaradda.github.io/#person"
+      },
+      "workPerformed": {
+        "@id": "https://pawankumaradda.github.io/talks/instrumentation-for-data-driven-pm/#talk"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Pawan Kumar Adda",
+          "item": "https://pawankumaradda.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Talks",
+          "item": "https://pawankumaradda.github.io/#talks"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Effective Instrumentation Strategies for Data-driven Product Management",
+          "item": "https://pawankumaradda.github.io/talks/instrumentation-for-data-driven-pm/"
+        }
+      ]
+    }
+  ]
+}
+    </script>
     <script>
         try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t } catch (e) {}
     </script>
@@ -44,7 +127,18 @@
             <a class="btn btn--ghost" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpawankumaradda.github.io%2Ftalks%2Finstrumentation-for-data-driven-pm%2F" target="_blank" rel="noopener">Share on LinkedIn <i class="uil uil-linkedin-alt"></i></a>
         </div>
         <section class="talk__block">
-            <div class="talk__block-head"><h2>Video</h2><a class="link" href="https://www.youtube.com/watch?v=6spkR2c9NLI" target="_blank" rel="noopener">Open on YouTube <i class="uil uil-arrow-right"></i></a></div>
+            <div class="talk__block-head"><h2>Key points</h2></div>
+            <ul class="talk__points">
+                <li>Product instrumentation means mapping your product to find the data points that matter: user actions, intents and whether users reach their goals.</li>
+                <li>Usage signals feed product analytics, engagement, churn prediction and prioritisation.</li>
+                <li>Teams usually move through four phases: asking an engineer friend, hacking an existing tool, dumping raw data, and finally building a shared data fabric with one taxonomy.</li>
+                <li>A four-step framework: Define the business outcomes (ROI, churn, LTV, conversion); Align on project structure, naming, properties and privacy; Instrument critical journeys end to end; Refine by clearing event debt and keeping the taxonomy current.</li>
+                <li>Best practices: track only properties you will use, name things consistently, put key properties on every event in a critical path, and check privacy before tracking sensitive data.</li>
+            </ul>
+            <p class="talk__byline">Talk by <a class="link" href="../../">Pawan Kumar Adda</a>, Senior Director of Product Management at Salesforce.</p>
+        </section>
+        <section class="talk__block">
+            <div class="talk__block-head"><h2>Video</h2><a class="link" href="https://www.youtube.com/watch?v=202612290318spkR2c9NLI" target="_blank" rel="noopener">Open on YouTube <i class="uil uil-arrow-right"></i></a></div>
             <div class="talk__frame talk__frame--video">
                 <iframe src="https://www.youtube-nocookie.com/embed/6spkR2c9NLI?rel=0" title="Effective Instrumentation Strategies for Data-driven Product Management (video)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
             </div>
@@ -65,6 +159,6 @@
         </span>
     </footer>
 
-    <script src="../../assets/js/main.js?v=202612181133"></script>
+    <script src="../../assets/js/main.js?v=202612290318"></script>
 </body>
 </html>
