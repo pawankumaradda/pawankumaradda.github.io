@@ -403,3 +403,10 @@ body.modal-open { overflow: hidden; }
 .talk__frame--video iframe { aspect-ratio: 16 / 9; }
 .talk__frame--slides { background: #f4f4f7; }
 .talk__frame--slides iframe { aspect-ratio: 4 / 3; min-height: 420px; }
+
+/*==================== AGENT-READY ====================*/
+.talk__points { list-style: disc; padding-left: 1.25rem; display: grid; gap: .6rem; max-width: 46rem; }
+.talk__points li::marker { color: var(--accent); }
+.talk__byline { margin-top: 1.25rem; font-size: .9rem; color: var(--muted); }
+.notfound { padding-top: 5rem; padding-bottom: 5rem; text-align: center; }
+.notfound .hero__ctas { justify-content: center; margin-top: 1.75rem; }
